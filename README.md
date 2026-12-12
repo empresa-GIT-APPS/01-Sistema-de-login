@@ -29,15 +29,26 @@ A aplicação permite cadastrar uma conta e autenticar o usuário em uma interfa
 
 ## ▶️ Como executar
 
+### Opção 1 — Baixar a aplicação
+
+[![Baixar Prosa Code](https://img.shields.io/badge/Baixar-Prosa%20Code-blue?style=for-the-badge)](https://github.com/empresa-GIT-APPS/03-Prosa-Code/releases/latest)
+
+Acesse o lançamento para baixar a aplicação e consultar
+o guia de instalação e execução.
+
+### Opção 2 — Executar pelo código-fonte
+
 Com JDK 21, JavaFX, MySQL e Connector/J disponíveis:
 
 ```bash
 bash support/tutorials/rodar.sh
 ```
 
-Veja o [guia de execução](support/tutorials/execucao.md) para definir os caminhos das dependências e preparar o banco. Os diagramas, wireframes e roteiros estão no [índice da documentação](docs/README.md).
+Veja o [guia de execução](support/tutorials/execucao.md)
+para definir os caminhos das dependências e preparar o banco.
 
----
+Os diagramas, wireframes e roteiros estão no
+[índice da documentação](docs/README.md).
 
 ## 🛠️ Tecnologias Utilizadas
 
