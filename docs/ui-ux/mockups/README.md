@@ -18,7 +18,7 @@ Nesta pasta estão os protótipos de alta fidelidade desenvolvidos exclusivament
 
 ## 🔀 2. Tela de Seleção de Acesso (Hub)
 
-Ecrã exibido após o login bem-sucedido para direcionar o usuário ao módulo desejado:
+Conceito visual original de seleção de módulos. Esta tela não é implementada na versão independente de login:
 
 <p align="center">
   <img src="SeleçãoAcesso.jpg" alt="Tela de Seleção de Acesso" width="350px">

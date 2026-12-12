@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32" role="img" aria-labelledby="titulo" shape-rendering="crispEdges">
+  <title id="titulo">Cadeado pixelado do sistema de login</title>
+  <rect width="32" height="32" fill="#dbe9ae"/>
+  <path fill="#301c2a" d="M10 5h12v3h3v9h3v11H4V17h3V8h3zm1 5v7h10v-7z" fill-rule="evenodd"/>
+  <path fill="#f0f4d3" d="M7 20h18v5H7z"/>
+  <path fill="#66846d" d="M14 21h4v3h-4z"/>
+</svg>
