@@ -35,7 +35,7 @@ Com JDK 21, JavaFX, MySQL e Connector/J disponíveis:
 bash support/tutorials/rodar.sh
 ```
 
-Veja o [guia de execução](support/tutorials/execucao.md) para definir os caminhos das dependências e preparar o banco.
+Veja o [guia de execução](support/tutorials/execucao.md) para definir os caminhos das dependências e preparar o banco. Os diagramas, wireframes e roteiros estão no [índice da documentação](docs/README.md).
 
 ---
 
