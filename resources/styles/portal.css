@@ -1,0 +1,20 @@
+.root { -fx-ink: #301c2a; -fx-leaf: #66846d; -fx-font-family: 'Monospace'; -fx-font-size: 13px; }
+.fundo-login { -fx-background-color: linear-gradient(to bottom right, #dfedbb, #bfd491 70%, #acc483); }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; -fx-border-color: transparent; -fx-padding: 0; }
+.cartao { -fx-background-color: #eef4d3; -fx-border-color: -fx-ink; -fx-border-width: 3; -fx-padding: 19 23 20 23;
+    -fx-effect: dropshadow(gaussian, #587055, 1, 1, 5, 5); }
+.titulo-pixel { -fx-font-family: 'Press Start 2P'; -fx-font-size: 17px; -fx-line-spacing: 5px; -fx-text-fill: -fx-ink; }
+.rotulo-area { -fx-font-family: 'Press Start 2P'; -fx-font-size: 9px; -fx-text-fill: #475f49; }
+.campo-rotulo { -fx-font-weight: bold; -fx-text-fill: -fx-ink; }
+.text-field { -fx-background-color: #fcfff1; -fx-background-radius: 9; -fx-border-radius: 9; -fx-border-color: -fx-ink;
+    -fx-border-width: 2; -fx-padding: 9 12; -fx-focus-color: transparent; -fx-faint-focus-color: transparent; }
+.text-field:focused { -fx-border-color: #54755b; -fx-background-color: white; }
+.button { -fx-cursor: hand; -fx-border-color: -fx-ink; -fx-border-width: 2; -fx-background-radius: 0; -fx-padding: 10 12; }
+.button:focused { -fx-border-color: #6f9274; }
+.button:hover { -fx-translate-y: 1; }
+.button:pressed { -fx-translate-y: 3; }
+.principal { -fx-background-color: -fx-ink; -fx-text-fill: #ecf4cd; -fx-font-family: 'Press Start 2P'; -fx-font-size: 10px; }
+.principal:hover { -fx-background-color: #503346; }
+.acao-secundaria { -fx-background-color: #dbe9ae; -fx-text-fill: -fx-ink; }
+.instrucao, .mensagem { -fx-text-fill: #563342; }
+.mensagem { -fx-min-height: 18; }
